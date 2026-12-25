@@ -151,4 +151,8 @@ fun DaftarSiswa(
     }
 }
 
-
+@Composable
+fun ItemSiswa(
+    siswa: Siswa,
+    modifier: Modifier = Modifier
+)
