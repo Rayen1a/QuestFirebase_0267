@@ -6,3 +6,5 @@ Sreenshoot Halaman Detail Siswa
 <img width="1920" height="1020" alt="Screenshot 2026-12-25 180500" src="https://github.com/user-attachments/assets/34bc4574-0b00-40b4-a1ec-1f1989a3f84e" />
 Sreenshoot Halaman Edit Siswa
 <img width="1920" height="1020" alt="Screenshot 2026-12-25 180523" src="https://github.com/user-attachments/assets/49bbb87d-85ce-4392-967c-84537f4961a8" />
+Sreenshoot Halaman Hasil Edit Siswa
+<img width="1920" height="1020" alt="Screenshot 2026-12-25 180537" src="https://github.com/user-attachments/assets/61091d02-1c21-47ed-af69-351d3d90772a" />
