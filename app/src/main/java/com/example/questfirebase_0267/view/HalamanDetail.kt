@@ -41,3 +41,11 @@ import com.example.questfirebase_0267.viewmodel.PenyediaViewModel
 import com.example.questfirebase_0267.viewmodel.StatusUIDetail
 import kotlinx.coroutines.launch
 
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun DetailSiswaScreen(
+    navigateToEditItem: (Int) -> Unit,
+    navigateBack: () -> Unit,
+    modifier: Modifier = Modifier,
+    viewModel: DetailViewModel = viewModel(factory = PenyediaViewModel.Factory)
+)
